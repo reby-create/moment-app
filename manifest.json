@@ -1,0 +1,16 @@
+{
+  "name": "MOMENT - I tuoi momenti",
+  "short_name": "MOMENT",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f5fc",
+  "theme_color": "#7446f5",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
